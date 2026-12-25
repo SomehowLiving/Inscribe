@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inscribe.somehowliving.tech/sitemap.xml

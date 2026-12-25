@@ -11,7 +11,7 @@
  * page on demand (the relay re-sends on every scan).
  */
 
-const AGENT_ENDPOINT = 'https://studio-bay-omega.vercel.app/api/agent';
+const AGENT_ENDPOINT = 'https://inscribe.somehowliving.tech/api/agent';
 const MAX_STEPS = 12;
 
 const ports = new Map(); // tabId -> Port
