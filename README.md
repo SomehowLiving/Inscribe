@@ -6,7 +6,7 @@ Inscribe is two things built on [WebMCP](https://github.com/webmachinelearning/w
 extension that lets an agent operate and tinker with any website, and a hosted workshop
 (`studio/`) that is itself a WebMCP site.
 
-**Live studio:** https://studio-bay-omega.vercel.app
+**Live studio:** https://inscribe.somehowliving.tech
 **Extension:** load `extension/` unpacked — see [extension/README.md](extension/README.md)
 
 ## Why browser agents struggle with websites
@@ -133,8 +133,9 @@ falling back to a direct call.
 - `smartdark` costs ~90ms and ~100KB of generated CSS on a large article and can miss colours
   applied after the scan, which is why filter-based `dark` remains the default.
 - Studio's `/api/*` endpoints are unauthenticated — fine for a demo, not for exposure.
-- The studio's `deploy` token is scoped to one Vercel project, so agent-built pages land as
-  deployments within it rather than separate projects.
+- The hosted studio runs on Cloudflare, where the `deploy` and shell tools are off: `deploy` exports
+  the files instead. The model list is empty until a provider key is set as a Worker secret
+  (`wrangler secret put GROQ_API_KEY` in `studio/`).
 
 ## License
 
